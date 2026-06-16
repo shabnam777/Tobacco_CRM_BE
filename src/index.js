@@ -1,6 +1,6 @@
 require("dotenv").config();
 require("express-async-errors");
-
+require("./services/emailAutomation"); // <-- import the email automation service
 const express = require("express");
 const cors = require("cors");
 const cron = require("node-cron");
