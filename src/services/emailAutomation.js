@@ -1,5 +1,5 @@
 const cron = require("node-cron");
-const pool = require("../config/db");
+const pool = require("../db/pool");
 const { sendEmail } = require("../services/emailService");
 
 // Monday 9 AM
